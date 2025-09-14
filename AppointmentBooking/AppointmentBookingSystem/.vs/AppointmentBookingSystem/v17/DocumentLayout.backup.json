@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|d:\\project\\practice\\appointmentbooking\\appointmentbookingsystem\\appointmentbookingsystem\\service\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|solutionrelative:appointmentbookingsystem\\service\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|d:\\project\\practice\\appointmentbooking\\appointmentbookingsystem\\appointmentbookingsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|solutionrelative:appointmentbookingsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|d:\\project\\practice\\appointmentbooking\\appointmentbookingsystem\\appointmentbookingsystem\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|solutionrelative:appointmentbookingsystem\\controllers\\appointmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|d:\\project\\practice\\appointmentbooking\\appointmentbookingsystem\\appointmentbookingsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|solutionrelative:appointmentbookingsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|d:\\project\\practice\\appointmentbooking\\appointmentbookingsystem\\appointmentbookingsystem\\model\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|solutionrelative:appointmentbookingsystem\\model\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|d:\\project\\practice\\appointmentbooking\\appointmentbookingsystem\\appointmentbookingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521F4359-2363-454F-A84A-0DAC75CA9028}|AppointmentBookingSystem\\AppointmentBookingSystem.csproj|solutionrelative:appointmentbookingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "AppointmentBookingSystem\\appsettings.json",
+              "ToolTip": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\appsettings.json",
+              "RelativeToolTip": "AppointmentBookingSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T19:38:59.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AppointmentBookingSystem\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AppointmentBookingSystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T18:36:58.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "AppointmentBookingSystem\\Program.cs",
+              "ToolTip": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Program.cs",
+              "RelativeToolTip": "AppointmentBookingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:10:00.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppointmentsController.cs",
+              "DocumentMoniker": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Controllers\\AppointmentsController.cs",
+              "RelativeDocumentMoniker": "AppointmentBookingSystem\\Controllers\\AppointmentsController.cs",
+              "ToolTip": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Controllers\\AppointmentsController.cs",
+              "RelativeToolTip": "AppointmentBookingSystem\\Controllers\\AppointmentsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:07:15.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Service\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "AppointmentBookingSystem\\Service\\AppointmentService.cs",
+              "ToolTip": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Service\\AppointmentService.cs",
+              "RelativeToolTip": "AppointmentBookingSystem\\Service\\AppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:05:50.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Model\\Appointment.cs",
+              "RelativeDocumentMoniker": "AppointmentBookingSystem\\Model\\Appointment.cs",
+              "ToolTip": "D:\\Project\\Practice\\AppointmentBooking\\AppointmentBookingSystem\\AppointmentBookingSystem\\Model\\Appointment.cs",
+              "RelativeToolTip": "AppointmentBookingSystem\\Model\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:02:46.177Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
